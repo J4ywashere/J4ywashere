@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Never lose hope, my heart, miracles dwell in the invisible. If the whole world turns against you keep your eyes on the Friend." — *Rumi*
+> "God will not place a burden on a man's shoulders knowing that he cannot carry it." — *Muhammad Ali*
 <!-- QUOTE_END -->
