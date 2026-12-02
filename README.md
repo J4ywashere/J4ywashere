@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "My health is in the hands of Allah, who has ways of testing us. Whatever happens, happens. I a'int the greatest - it's Allah. I gave myself a job. I work for God." — *Muhammad Ali*
+> "You are not just the drop in the ocean. You are the mighty ocean in the drop." — *Rumi*
 <!-- QUOTE_END -->
