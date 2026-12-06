@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "No one starts out on top. You have to work your way up." — *Muhammad Ali*
+> "The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — *Abraham Lincoln*
 <!-- QUOTE_END -->
