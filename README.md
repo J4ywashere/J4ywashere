@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — *Abraham Lincoln*
+> "I died as a mineral and became a plant, I died as a plant and rose to animal, I died as an animal and I was Man. Why should I fear? When was I less by dying?" — *Rumi*
 <!-- QUOTE_END -->
