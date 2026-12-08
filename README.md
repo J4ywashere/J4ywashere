@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "I died as a mineral and became a plant, I died as a plant and rose to animal, I died as an animal and I was Man. Why should I fear? When was I less by dying?" — *Rumi*
+> "You are not just the drop in the ocean. You are the mighty ocean in the drop." — *Rumi*
 <!-- QUOTE_END -->
