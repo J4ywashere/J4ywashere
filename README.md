@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Luxury Must Be Comfortable, Otherwise It Is Not Luxury." — *Coco Chanel*
+> "A man may be as straight as an arrow, but even then he will have some critics." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
