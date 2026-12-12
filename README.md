@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Reciter and listener of the Qur'an are alike in prize and reward." — *Ali ibn Abi Talib (R.A)*
+> "What is politics? Political system is equal to development politics plus political politics." — *Abdul Kalam*
 <!-- QUOTE_END -->
