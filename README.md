@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "The minute I heard my first love story, I started looking for you." — *Rumi*
+> "What Can You Do To Promote World Peace? Go Home And Love Your Family." — *Mother Teresa*
 <!-- QUOTE_END -->
