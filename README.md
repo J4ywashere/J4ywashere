@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "What Can You Do To Promote World Peace? Go Home And Love Your Family." — *Mother Teresa*
+> "Loyalty To The Country Always. Loyalty To The Government When It Deserves It." — *Mark Twain*
 <!-- QUOTE_END -->
