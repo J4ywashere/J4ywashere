@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Loyalty To The Country Always. Loyalty To The Government When It Deserves It." — *Mark Twain*
+> "A Life Of Leisure And A Life Of Laziness Are Two Things. There Will Be Sleeping Enough In The Grave." — *Benjamin Franklin*
 <!-- QUOTE_END -->
