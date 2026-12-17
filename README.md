@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "A Life Of Leisure And A Life Of Laziness Are Two Things. There Will Be Sleeping Enough In The Grave." — *Benjamin Franklin*
+> "People Say Satire Is Dead. It'S Not Dead; It'S Alive And Living In The White House." — *Robin Williams*
 <!-- QUOTE_END -->
