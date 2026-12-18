@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "People Say Satire Is Dead. It'S Not Dead; It'S Alive And Living In The White House." — *Robin Williams*
+> "No sanction can stand against ignited minds." — *Abdul Kalam*
 <!-- QUOTE_END -->
