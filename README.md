@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Let Us Live So That When We Come To Die Even The Undertaker Will Be Sorry." — *Mark Twain*
+> "For those who practice tyranny and deprive others of their rights, I will be harsh and stern, but for those who follow the law, I will be most soft and tender." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
