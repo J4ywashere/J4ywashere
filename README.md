@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "For those who practice tyranny and deprive others of their rights, I will be harsh and stern, but for those who follow the law, I will be most soft and tender." — *Umar ibn Al-Khattāb (R.A)*
+> "There is no capital more useful than intellect and wisdom, and there is no indigence more injurious than ignorance and unawareness." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
