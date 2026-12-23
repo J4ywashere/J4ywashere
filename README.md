@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "There is no capital more useful than intellect and wisdom, and there is no indigence more injurious than ignorance and unawareness." — *Ali ibn Abi Talib (R.A)*
+> "Champions have to have the skill and the will. But the will must be stronger than the skill." — *Muhammad Ali*
 <!-- QUOTE_END -->
