@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Champions have to have the skill and the will. But the will must be stronger than the skill." — *Muhammad Ali*
+> "Pondering must turn out to be your cash asset, regardless of whichever ups and downs you occur throughout in the everyday living." — *Abdul Kalam*
 <!-- QUOTE_END -->
