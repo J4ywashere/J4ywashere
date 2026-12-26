@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "The Dog Is A Gentleman; I Hope To Go To His Heaven Not Man'S." — *Mark Twain*
+> "The best way to make your dreams come true is to wake up." — *Muhammad Ali*
 <!-- QUOTE_END -->
