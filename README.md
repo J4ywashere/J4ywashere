@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "The best way to make your dreams come true is to wake up." — *Muhammad Ali*
+> "The Value Of An Idea Lies In The Using Of It." — *Thomas A. Edison*
 <!-- QUOTE_END -->
