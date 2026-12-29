@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "Allah's the Arabic term for God. Stand up for God, fight for God, work for God and do the right thing, and go the right way, things will end up in your corner." — *Muhammad Ali*
+> "You Can Have No Dominion Greater Or Less Than That Over Yourself." — *Leonardo Da Vinci*
 <!-- QUOTE_END -->
