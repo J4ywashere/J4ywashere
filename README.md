@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "You Can Have No Dominion Greater Or Less Than That Over Yourself." — *Leonardo Da Vinci*
+> "A Man Who Is Good Enough To Shed His Blood For The Country Is Good Enough To Be Given A Square Deal Afterwards." — *Theodore Roosevelt*
 <!-- QUOTE_END -->
