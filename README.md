@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "A Man Who Is Good Enough To Shed His Blood For The Country Is Good Enough To Be Given A Square Deal Afterwards." — *Theodore Roosevelt*
+> "Give up to grace. The ocean takes care of each wave 'til it gets to shore. You need more help than you know." — *Rumi*
 <!-- QUOTE_END -->
