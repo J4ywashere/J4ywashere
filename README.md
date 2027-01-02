@@ -4,5 +4,5 @@ Hi there, I'm Jay Liggens
 #!echo "Building, breaking, and securing networks & systems."
 ### Daily Tech Quotes
 <!-- QUOTE_START -->
-> "No Great Intellectual Thing Was Ever Done By Great Effort." — *Theodore Roosevelt*
+> "For me, there are two types of people: the young and the experienced." — *Abdul Kalam*
 <!-- QUOTE_END -->
